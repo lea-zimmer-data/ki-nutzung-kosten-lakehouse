@@ -1,6 +1,6 @@
 # Verlässliche Daten für KI-Agenten
 
-*Ein Projekt von **Lea Zimmer** · BI-Transformation und Data Governance · [LinkedIn](https://www.linkedin.com/in/leazimmer/)*
+*Ein Projekt von **Lea Zimmer** · Datenplattformen, Datenpipelines und Data Governance · [LinkedIn](https://www.linkedin.com/in/leazimmer/)*
 
 **Ein KI-Agent beantwortet jede Frage. Auch dann, wenn die Daten darunter falsch sind.**
 
